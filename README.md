@@ -11,6 +11,7 @@ dungeons, world maps and VTT-ready encounters.
 | Inkarnate | Browser | Freemium | Fantasy cartography |
 | Dungeondraft | Desktop | Paid | Detailed battle maps |
 | Dungeon Scrawl | Browser | Free | Dungeon layouts |
+| [Quarry](https://thestoryshack.com/writer/battle-map-maker/) | Browser | Freemium | Square or hex grids and PNG export |
 
 ## Categories
 
